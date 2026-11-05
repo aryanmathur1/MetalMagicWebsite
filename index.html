@@ -217,6 +217,16 @@
     </header>
 
     <main>
+      <section class="laptop-intro" data-laptop-intro aria-label="Metal Magic FTC #23362">
+        <div class="laptop-stage">
+          <canvas class="laptop-canvas" aria-hidden="true"></canvas>
+          <div class="laptop-copy">
+            <p class="label">FIRST Tech Challenge &middot; Team #23362</p>
+            <p class="laptop-scroll">Scroll to enter</p>
+          </div>
+        </div>
+      </section>
+
       <section class="hero">
         <div class="wrap hero-grid">
           <div>
@@ -386,6 +396,15 @@
     </footer>
 
     <script src="script.js"></script>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+        }
+      }
+    </script>
+    <script type="module" src="laptop-hero.js"></script>
 
     <script>
       /* ── Metal Magic Intro Sequence ── */

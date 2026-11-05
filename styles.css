@@ -434,6 +434,79 @@ main,
 
 /* ---------- home hero ---------- */
 
+/* ---------- home: laptop opener ---------- */
+
+/* Tall track that pins the 3D stage while scrolling flies the camera into the screen */
+.laptop-intro {
+  position: relative;
+  height: 260vh;
+  height: 260svh;
+}
+
+.laptop-intro-off {
+  display: none;
+}
+
+.laptop-stage {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  height: 100svh;
+  overflow: hidden;
+  background: #030206;
+}
+
+.laptop-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.laptop-copy {
+  position: absolute;
+  inset: auto 0 clamp(20px, 5vh, 44px);
+  display: grid;
+  justify-items: center;
+  gap: 14px;
+  text-align: center;
+  pointer-events: none;
+}
+
+.laptop-scroll {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.laptop-scroll::after {
+  content: "";
+  width: 1px;
+  height: 38px;
+  background: linear-gradient(var(--lilac), transparent);
+  transform-origin: top;
+  animation: scroll-cue 1.8s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}
+
+@keyframes scroll-cue {
+  0% {
+    transform: scaleY(0);
+    opacity: 1;
+  }
+  60% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scaleY(1);
+    opacity: 0;
+  }
+}
+
 .hero {
   position: relative;
   overflow: hidden;
