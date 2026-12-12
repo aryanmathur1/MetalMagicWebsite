@@ -1204,6 +1204,11 @@ main,
   object-fit: cover;
 }
 
+.robot-shot-render img {
+  object-fit: contain;
+  padding: 16px;
+}
+
 .robot-copy {
   display: grid;
   gap: 14px;
